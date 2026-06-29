@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply min-h-screen bg-page-gradient;
+  }
+
+  .card-panel {
+    @apply overflow-hidden rounded-2xl border border-white/60 bg-white/80 shadow-card backdrop-blur-sm;
+  }
+
+  .toolbar-panel {
+    @apply border-b border-primary-100 bg-toolbar-gradient p-4;
+  }
+}
